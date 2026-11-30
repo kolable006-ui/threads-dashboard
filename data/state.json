@@ -5773,7 +5773,7 @@
       "first_date": "2026-11-27"
     },
     "DgOltruiGI8": {
-      "likes": 3211,
+      "likes": 3213,
       "first_date": "2026-11-27"
     },
     "DgO7HadEcH6": {
@@ -5945,7 +5945,7 @@
       "first_date": "2026-11-29"
     },
     "DgUEkt2o6az": {
-      "likes": 3588,
+      "likes": 3596,
       "first_date": "2026-11-29"
     },
     "DgUsPxDILj1": {
@@ -5981,7 +5981,7 @@
       "first_date": "2026-11-30"
     },
     "DgW0vbDkleJ": {
-      "likes": 1243,
+      "likes": 1260,
       "first_date": "2026-11-30"
     },
     "DgXRLsvMXPj": {
@@ -6019,24 +6019,41 @@
     "DgXncjKozxc": {
       "likes": null,
       "first_date": "2026-11-30"
+    },
+    "DgWg9BSFBdd": {
+      "likes": 1210,
+      "first_date": "2026-11-30"
+    },
+    "DgYKwEbHwU3": {
+      "likes": null,
+      "first_date": "2026-11-30"
+    },
+    "DgYNgb-Elq1": {
+      "likes": null,
+      "first_date": "2026-11-30"
+    },
+    "DgW479ICqp9": {
+      "likes": null,
+      "first_date": "2026-11-30"
+    },
+    "DgWY5GdAe6N": {
+      "likes": null,
+      "first_date": "2026-11-30"
+    },
+    "DgW7RH5DC3i": {
+      "likes": null,
+      "first_date": "2026-11-30"
+    },
+    "DgXWxbZCY9L": {
+      "likes": null,
+      "first_date": "2026-11-30"
+    },
+    "DgXpcd5mUmx": {
+      "likes": null,
+      "first_date": "2026-11-30"
     }
   },
   "script_history": [
-    {
-      "date": "2026-11-15",
-      "ids": [
-        "DfwBBd0kcXX",
-        "DfPDJBnkopd",
-        "DfuTcNrEqhk",
-        "DfxBjR0Grpd"
-      ],
-      "categories": [
-        "🤔 好奇型",
-        "⚠️ 警示型",
-        "🔄 顛覆型",
-        "🪞 代入型"
-      ]
-    },
     {
       "date": "2026-11-16",
       "ids": [
@@ -6460,6 +6477,21 @@
         "🤔 好奇型",
         "⚠️ 警示型",
         "🔄 顛覆型"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "ids": [
+        "DgYKwEbHwU3",
+        "DgXksN0ielH",
+        "DgWY5GdAe6N",
+        "DgW7RH5DC3i"
+      ],
+      "categories": [
+        "🤔 好奇型",
+        "⚠️ 警示型",
+        "🔄 顛覆型",
+        "🪞 代入型"
       ]
     }
   ]
