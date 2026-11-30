@@ -5945,7 +5945,7 @@
       "first_date": "2026-11-29"
     },
     "DgUEkt2o6az": {
-      "likes": 1944,
+      "likes": 3588,
       "first_date": "2026-11-29"
     },
     "DgUsPxDILj1": {
@@ -5967,24 +5967,61 @@
     "DgUr6zlElhh": {
       "likes": null,
       "first_date": "2026-11-29"
+    },
+    "DgUtCiLoLGL": {
+      "likes": 51000,
+      "first_date": "2026-11-30"
+    },
+    "DgWcMFWERrU": {
+      "likes": 3055,
+      "first_date": "2026-11-30"
+    },
+    "DgVJO-JGUd8": {
+      "likes": 1971,
+      "first_date": "2026-11-30"
+    },
+    "DgW0vbDkleJ": {
+      "likes": 1243,
+      "first_date": "2026-11-30"
+    },
+    "DgXRLsvMXPj": {
+      "likes": 1049,
+      "first_date": "2026-11-30"
+    },
+    "DgXbZcrlYxj": {
+      "likes": null,
+      "first_date": "2026-11-30"
+    },
+    "DgXdPZiGPZf": {
+      "likes": null,
+      "first_date": "2026-11-30"
+    },
+    "DgWEVlYgdN5": {
+      "likes": null,
+      "first_date": "2026-11-30"
+    },
+    "DgW2e0YluqU": {
+      "likes": null,
+      "first_date": "2026-11-30"
+    },
+    "DgXksN0ielH": {
+      "likes": null,
+      "first_date": "2026-11-30"
+    },
+    "DgXkOYrEwB_": {
+      "likes": null,
+      "first_date": "2026-11-30"
+    },
+    "DgXtWVBo_FU": {
+      "likes": null,
+      "first_date": "2026-11-30"
+    },
+    "DgXncjKozxc": {
+      "likes": null,
+      "first_date": "2026-11-30"
     }
   },
   "script_history": [
-    {
-      "date": "2026-11-15",
-      "ids": [
-        "DfwszX7kzaF",
-        "DfwpiUbkoiy",
-        "DfrYGA9k_sX",
-        "Dft7FTdCIlS"
-      ],
-      "categories": [
-        "🤔 好奇型",
-        "⚠️ 警示型",
-        "🔄 顛覆型",
-        "🪞 代入型"
-      ]
-    },
     {
       "date": "2026-11-15",
       "ids": [
@@ -6408,6 +6445,21 @@
         "⚠️ 警示型",
         "🔄 顛覆型",
         "🪞 代入型"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "ids": [
+        "DgUtCiLoLGL",
+        "DgWcMFWERrU",
+        "DgVJO-JGUd8",
+        "DgW0vbDkleJ"
+      ],
+      "categories": [
+        "🔥 萬用開頭",
+        "🤔 好奇型",
+        "⚠️ 警示型",
+        "🔄 顛覆型"
       ]
     }
   ]
