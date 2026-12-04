@@ -5773,7 +5773,7 @@
       "first_date": "2026-11-27"
     },
     "DgOltruiGI8": {
-      "likes": 3221,
+      "likes": 3222,
       "first_date": "2026-11-27"
     },
     "DgO7HadEcH6": {
@@ -5945,7 +5945,7 @@
       "first_date": "2026-11-29"
     },
     "DgUEkt2o6az": {
-      "likes": 3612,
+      "likes": 3617,
       "first_date": "2026-11-29"
     },
     "DgUsPxDILj1": {
@@ -6057,7 +6057,7 @@
       "first_date": "2026-12-01"
     },
     "DgZ-h5VkvAE": {
-      "likes": 5330,
+      "likes": 5345,
       "first_date": "2026-12-01"
     },
     "DgZDWcNk4sz": {
@@ -6161,7 +6161,7 @@
       "first_date": "2026-12-03"
     },
     "DgaQhEmk6UF": {
-      "likes": 1053,
+      "likes": 1063,
       "first_date": "2026-12-03"
     },
     "Dgew9QlEzbj": {
@@ -6191,24 +6191,29 @@
     "Dgdr1beB_Uc": {
       "likes": null,
       "first_date": "2026-12-03"
+    },
+    "DgegaS7ESol": {
+      "likes": 3791,
+      "first_date": "2026-12-04"
+    },
+    "DgN1lPIj0oi": {
+      "likes": 2457,
+      "first_date": "2026-12-04"
+    },
+    "DgfFiq7o6BC": {
+      "likes": 2051,
+      "first_date": "2026-12-04"
+    },
+    "DggvD4fGFRs": {
+      "likes": 1662,
+      "first_date": "2026-12-04"
+    },
+    "DgfIZrFkZ1n": {
+      "likes": 1086,
+      "first_date": "2026-12-04"
     }
   },
   "script_history": [
-    {
-      "date": "2026-11-18",
-      "ids": [
-        "Df1pc7MmroD",
-        "Df2HJAtksOK",
-        "Df4gpXHn-So",
-        "Df4kU9eI8jt"
-      ],
-      "categories": [
-        "🤔 好奇型",
-        "⚠️ 警示型",
-        "🔄 顛覆型",
-        "🪞 代入型"
-      ]
-    },
     {
       "date": "2026-11-18",
       "ids": [
@@ -6636,6 +6641,21 @@
         "DgaQhEmk6UF",
         "Dgew4QPkpQd",
         "Dget6dME27O"
+      ],
+      "categories": [
+        "🤔 好奇型",
+        "⚠️ 警示型",
+        "🔄 顛覆型",
+        "🪞 代入型"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "ids": [
+        "DgegaS7ESol",
+        "DgN1lPIj0oi",
+        "DgfFiq7o6BC",
+        "DggvD4fGFRs"
       ],
       "categories": [
         "🤔 好奇型",
