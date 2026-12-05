@@ -5945,7 +5945,7 @@
       "first_date": "2026-11-29"
     },
     "DgUEkt2o6az": {
-      "likes": 3619,
+      "likes": 3620,
       "first_date": "2026-11-29"
     },
     "DgUsPxDILj1": {
@@ -6261,7 +6261,7 @@
       "first_date": "2026-12-05"
     },
     "DgiAI2EEgXs": {
-      "likes": 4150,
+      "likes": 5784,
       "first_date": "2026-12-05"
     },
     "DgXn7FoklV-": {
@@ -6269,7 +6269,7 @@
       "first_date": "2026-12-05"
     },
     "Dghij6bmHxy": {
-      "likes": 1440,
+      "likes": 1452,
       "first_date": "2026-12-05"
     },
     "DgfgJNCEh_D": {
@@ -6299,24 +6299,33 @@
     "DgjBiE7EZNV": {
       "likes": null,
       "first_date": "2026-12-05"
+    },
+    "DgjKqjICFx9": {
+      "likes": 2900,
+      "first_date": "2026-12-05"
+    },
+    "DgL56zCFBwk": {
+      "likes": 1194,
+      "first_date": "2026-12-05"
+    },
+    "Dgkrra7I2R5": {
+      "likes": null,
+      "first_date": "2026-12-05"
+    },
+    "Dgksv8mB-5z": {
+      "likes": null,
+      "first_date": "2026-12-05"
+    },
+    "Dgjl-6rH9n8": {
+      "likes": null,
+      "first_date": "2026-12-05"
+    },
+    "DgkIMNWk1IN": {
+      "likes": null,
+      "first_date": "2026-12-05"
     }
   },
   "script_history": [
-    {
-      "date": "2026-11-19",
-      "ids": [
-        "DfYFcLeElcq",
-        "Df0pCHkgdBp",
-        "Df6lkMaifPl",
-        "Df7fDQ2GiMX"
-      ],
-      "categories": [
-        "🤔 好奇型",
-        "⚠️ 警示型",
-        "🔄 顛覆型",
-        "🪞 代入型"
-      ]
-    },
     {
       "date": "2026-11-20",
       "ids": [
@@ -6744,6 +6753,21 @@
         "DgG1iNXmKUX",
         "Dghij6bmHxy",
         "DgkWwz2E1uF"
+      ],
+      "categories": [
+        "🤔 好奇型",
+        "⚠️ 警示型",
+        "🔄 顛覆型",
+        "🪞 代入型"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "ids": [
+        "DgiAI2EEgXs",
+        "DgFoL5-EiOq",
+        "Dgjl-6rH9n8",
+        "DgkIMNWk1IN"
       ],
       "categories": [
         "🤔 好奇型",
