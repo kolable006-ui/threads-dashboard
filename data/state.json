@@ -6467,21 +6467,6 @@
   },
   "script_history": [
     {
-      "date": "2026-11-23",
-      "ids": [
-        "DgFlqcIowCL",
-        "DgFjO9fE0Wc",
-        "DgEI9x5kxPL",
-        "DgGChFPj5W-"
-      ],
-      "categories": [
-        "🤔 好奇型",
-        "⚠️ 警示型",
-        "🔄 顛覆型",
-        "🪞 代入型"
-      ]
-    },
-    {
       "date": "2026-11-24",
       "ids": [
         "DgGvwG6iBql",
@@ -6912,6 +6897,17 @@
         "⚠️ 警示型",
         "🔄 顛覆型",
         "🪞 代入型"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "ids": [
+        "DgXn7FoklV-",
+        "DgOltruiGI8"
+      ],
+      "categories": [
+        "🤔 好奇型",
+        "⚠️ 警示型"
       ]
     }
   ]
