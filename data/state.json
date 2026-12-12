@@ -6587,24 +6587,17 @@
     "Dg1KucMIB3_": {
       "likes": null,
       "first_date": "2026-12-12"
+    },
+    "Dg2Quzhhgp7": {
+      "likes": null,
+      "first_date": "2026-12-12"
+    },
+    "Dg2PrR7FD--": {
+      "likes": null,
+      "first_date": "2026-12-12"
     }
   },
   "script_history": [
-    {
-      "date": "2026-11-26",
-      "ids": [
-        "DgKtIgoE4cs",
-        "DgAMt7to8Mc",
-        "DgLZN-8k6tT",
-        "DgLzEJXE10U"
-      ],
-      "categories": [
-        "🤔 好奇型",
-        "⚠️ 警示型",
-        "🔄 顛覆型",
-        "🪞 代入型"
-      ]
-    },
     {
       "date": "2026-11-27",
       "ids": [
@@ -7028,6 +7021,19 @@
       "categories": [
         "🤔 好奇型",
         "⚠️ 警示型"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "ids": [
+        "Dg2Quzhhgp7",
+        "Dg2PrR7FD--",
+        "Dgw0px2CZ7u"
+      ],
+      "categories": [
+        "🤔 好奇型",
+        "⚠️ 警示型",
+        "🔄 顛覆型"
       ]
     }
   ]
