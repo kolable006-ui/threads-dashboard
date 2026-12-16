@@ -6709,7 +6709,7 @@
       "first_date": "2026-12-14"
     },
     "Dg66XklE0qa": {
-      "likes": 5329,
+      "likes": 6004,
       "first_date": "2026-12-15"
     },
     "Dg664ddExqD": {
@@ -6811,24 +6811,57 @@
     "Dg9WXBVD7qF": {
       "likes": null,
       "first_date": "2026-12-16"
+    },
+    "DhAXtEJE_fe": {
+      "likes": null,
+      "first_date": "2026-12-16"
+    },
+    "DhA4Ea6Dggr": {
+      "likes": null,
+      "first_date": "2026-12-16"
+    },
+    "DhA5yIkkj59": {
+      "likes": null,
+      "first_date": "2026-12-16"
+    },
+    "DhAl0_QybDw": {
+      "likes": null,
+      "first_date": "2026-12-16"
+    },
+    "Dg_g89unKz0": {
+      "likes": null,
+      "first_date": "2026-12-16"
+    },
+    "DhAuCfiko8K": {
+      "likes": null,
+      "first_date": "2026-12-16"
+    },
+    "Dg7rDLMGhe1": {
+      "likes": null,
+      "first_date": "2026-12-16"
+    },
+    "DhAmBFAkkQ5": {
+      "likes": null,
+      "first_date": "2026-12-16"
+    },
+    "DhAeSMBGsjL": {
+      "likes": null,
+      "first_date": "2026-12-16"
+    },
+    "DhAezNxkuHJ": {
+      "likes": null,
+      "first_date": "2026-12-16"
+    },
+    "DhA4jqQEqs6": {
+      "likes": null,
+      "first_date": "2026-12-16"
+    },
+    "DhA5_81EfQr": {
+      "likes": null,
+      "first_date": "2026-12-16"
     }
   },
   "script_history": [
-    {
-      "date": "2026-11-30",
-      "ids": [
-        "DgUtCiLoLGL",
-        "DgWcMFWERrU",
-        "DgVJO-JGUd8",
-        "DgW0vbDkleJ"
-      ],
-      "categories": [
-        "🔥 萬用開頭",
-        "🤔 好奇型",
-        "⚠️ 警示型",
-        "🔄 顛覆型"
-      ]
-    },
     {
       "date": "2026-11-30",
       "ids": [
@@ -7244,6 +7277,21 @@
         "Dg_lO0cCSRL",
         "Dg664ddExqD",
         "Dgy_nIakzXg"
+      ],
+      "categories": [
+        "🤔 好奇型",
+        "⚠️ 警示型",
+        "🔄 顛覆型",
+        "🪞 代入型"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "ids": [
+        "DhAXtEJE_fe",
+        "DhA4Ea6Dggr",
+        "DhAuCfiko8K",
+        "Dg7rDLMGhe1"
       ],
       "categories": [
         "🤔 好奇型",
