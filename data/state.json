@@ -6205,7 +6205,7 @@
       "first_date": "2026-12-04"
     },
     "DggvD4fGFRs": {
-      "likes": 6708,
+      "likes": 6740,
       "first_date": "2026-12-04"
     },
     "DgfIZrFkZ1n": {
@@ -6265,7 +6265,7 @@
       "first_date": "2026-12-05"
     },
     "DgXn7FoklV-": {
-      "likes": 3305,
+      "likes": 3312,
       "first_date": "2026-12-05"
     },
     "Dghij6bmHxy": {
@@ -6565,7 +6565,7 @@
       "first_date": "2026-12-12"
     },
     "Dgy_nIakzXg": {
-      "likes": 3246,
+      "likes": 3248,
       "first_date": "2026-12-12"
     },
     "Dg1BVjGTAWp": {
@@ -6713,7 +6713,7 @@
       "first_date": "2026-12-15"
     },
     "Dg664ddExqD": {
-      "likes": 3292,
+      "likes": 3324,
       "first_date": "2026-12-15"
     },
     "Dg86kygiW-t": {
@@ -6775,24 +6775,45 @@
     "DgrwsiKE9cR": {
       "likes": null,
       "first_date": "2026-12-16"
+    },
+    "Dg6i8bIAMIg": {
+      "likes": 2669,
+      "first_date": "2026-12-16"
+    },
+    "Dg_lPUXE6LY": {
+      "likes": null,
+      "first_date": "2026-12-16"
+    },
+    "Dg_VIj_Dn3l": {
+      "likes": null,
+      "first_date": "2026-12-16"
+    },
+    "Dg99zQAksUN": {
+      "likes": null,
+      "first_date": "2026-12-16"
+    },
+    "Dg_lO0cCSRL": {
+      "likes": null,
+      "first_date": "2026-12-16"
+    },
+    "Dg9RIaxkkcW": {
+      "likes": null,
+      "first_date": "2026-12-16"
+    },
+    "Dg9SsqCE3zT": {
+      "likes": null,
+      "first_date": "2026-12-16"
+    },
+    "Dg_c0wmjHGS": {
+      "likes": null,
+      "first_date": "2026-12-16"
+    },
+    "Dg9WXBVD7qF": {
+      "likes": null,
+      "first_date": "2026-12-16"
     }
   },
   "script_history": [
-    {
-      "date": "2026-11-29",
-      "ids": [
-        "DgUcdgeAfEe",
-        "DgUsPxDILj1",
-        "DgUr6zlElhh",
-        "DgUEkt2o6az"
-      ],
-      "categories": [
-        "🤔 好奇型",
-        "⚠️ 警示型",
-        "🔄 顛覆型",
-        "🪞 代入型"
-      ]
-    },
     {
       "date": "2026-11-30",
       "ids": [
@@ -7214,6 +7235,21 @@
         "🤔 好奇型",
         "⚠️ 警示型",
         "🔄 顛覆型"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "ids": [
+        "DggvD4fGFRs",
+        "Dg_lO0cCSRL",
+        "Dg664ddExqD",
+        "Dgy_nIakzXg"
+      ],
+      "categories": [
+        "🤔 好奇型",
+        "⚠️ 警示型",
+        "🔄 顛覆型",
+        "🪞 代入型"
       ]
     }
   ]
