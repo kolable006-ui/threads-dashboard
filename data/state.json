@@ -6093,7 +6093,7 @@
       "first_date": "2026-12-01"
     },
     "DgbbbobgSm_": {
-      "likes": 5165,
+      "likes": 32000,
       "first_date": "2026-12-02"
     },
     "DgZsik6Erat": {
@@ -6885,7 +6885,7 @@
       "first_date": "2026-12-17"
     },
     "DhCkUbfku3Q": {
-      "likes": 6311,
+      "likes": 25000,
       "first_date": "2026-12-17"
     },
     "DhCW4cxmc31": {
@@ -6967,24 +6967,53 @@
     "DhDGFMGE-U0": {
       "likes": null,
       "first_date": "2026-12-17"
+    },
+    "Dgm3yxME0aB": {
+      "likes": 79000,
+      "first_date": "2026-12-18"
+    },
+    "DhE6g35GZVd": {
+      "likes": 47000,
+      "first_date": "2026-12-18"
+    },
+    "DgfiPYOH538": {
+      "likes": 45000,
+      "first_date": "2026-12-18"
+    },
+    "DghBbDeIJ6u": {
+      "likes": 39000,
+      "first_date": "2026-12-18"
+    },
+    "Dgb1DJYExIi": {
+      "likes": 21000,
+      "first_date": "2026-12-18"
+    },
+    "DgbQu0Mk-jr": {
+      "likes": 17000,
+      "first_date": "2026-12-18"
+    },
+    "Dg_b26YjK5g": {
+      "likes": 15000,
+      "first_date": "2026-12-18"
+    },
+    "DghABHCGPnJ": {
+      "likes": 15000,
+      "first_date": "2026-12-18"
+    },
+    "DhCmSUWAWU4": {
+      "likes": 14000,
+      "first_date": "2026-12-18"
+    },
+    "DgfPoUqk5aU": {
+      "likes": 14000,
+      "first_date": "2026-12-18"
+    },
+    "DhEz-GhDv-p": {
+      "likes": 11000,
+      "first_date": "2026-12-18"
     }
   },
   "script_history": [
-    {
-      "date": "2026-12-03",
-      "ids": [
-        "DgZ5QAwE2QN",
-        "DgT4FVhkujv",
-        "DgclZaAmyjd",
-        "DgeAT6Io7tw"
-      ],
-      "categories": [
-        "🤔 好奇型",
-        "⚠️ 警示型",
-        "🔄 顛覆型",
-        "🪞 代入型"
-      ]
-    },
     {
       "date": "2026-12-03",
       "ids": [
@@ -7400,6 +7429,21 @@
         "DhDYgwCDlxi",
         "DhDS1QFE8LB",
         "DhDF0p9GIg-"
+      ],
+      "categories": [
+        "🤔 好奇型",
+        "⚠️ 警示型",
+        "🔄 顛覆型",
+        "🪞 代入型"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "ids": [
+        "Dgoh7MFGTgy",
+        "Dgm3yxME0aB",
+        "DhE6g35GZVd",
+        "DgfiPYOH538"
       ],
       "categories": [
         "🤔 好奇型",
