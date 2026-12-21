@@ -7031,24 +7031,13 @@
     "Dg5O_JRI7XX": {
       "likes": 11000,
       "first_date": "2026-12-20"
+    },
+    "DhFBSrGEesY": {
+      "likes": 8917,
+      "first_date": "2026-12-21"
     }
   },
   "script_history": [
-    {
-      "date": "2026-12-06",
-      "ids": [
-        "DgDLCY0GW6E",
-        "DgPDhevEYXg",
-        "DgjJAxJnYfC",
-        "Dgm5Aovo1qK"
-      ],
-      "categories": [
-        "🤔 好奇型",
-        "⚠️ 警示型",
-        "🔄 顛覆型",
-        "🪞 代入型"
-      ]
-    },
     {
       "date": "2026-12-06",
       "ids": [
@@ -7461,6 +7450,21 @@
       "date": "2026-12-20",
       "ids": [
         "Dgm76MREylV",
+        "Dgoh7MFGTgy",
+        "Dgm3yxME0aB",
+        "DhE6g35GZVd"
+      ],
+      "categories": [
+        "🤔 好奇型",
+        "⚠️ 警示型",
+        "🔄 顛覆型",
+        "🪞 代入型"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "ids": [
+        "DhFBSrGEesY",
         "Dgoh7MFGTgy",
         "Dgm3yxME0aB",
         "DhE6g35GZVd"
