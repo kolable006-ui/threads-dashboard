@@ -7033,26 +7033,19 @@
       "first_date": "2026-12-20"
     },
     "DhFBSrGEesY": {
-      "likes": 8917,
+      "likes": 8918,
+      "first_date": "2026-12-21"
+    },
+    "DgoVWrmICT5": {
+      "likes": 7901,
+      "first_date": "2026-12-21"
+    },
+    "DhKFDktFhbk": {
+      "likes": 7265,
       "first_date": "2026-12-21"
     }
   },
   "script_history": [
-    {
-      "date": "2026-12-06",
-      "ids": [
-        "DgmBc8MEmnA",
-        "Dgm9S6YgQki",
-        "Dgm_VF6pQOw",
-        "DgnCElJHTrA"
-      ],
-      "categories": [
-        "🤔 好奇型",
-        "⚠️ 警示型",
-        "🔄 顛覆型",
-        "🪞 代入型"
-      ]
-    },
     {
       "date": "2026-12-07",
       "ids": [
@@ -7468,6 +7461,21 @@
         "Dgoh7MFGTgy",
         "Dgm3yxME0aB",
         "DhE6g35GZVd"
+      ],
+      "categories": [
+        "🤔 好奇型",
+        "⚠️ 警示型",
+        "🔄 顛覆型",
+        "🪞 代入型"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "ids": [
+        "DhKFDktFhbk",
+        "DgoVWrmICT5",
+        "Dgoh7MFGTgy",
+        "Dgm3yxME0aB"
       ],
       "categories": [
         "🤔 好奇型",
