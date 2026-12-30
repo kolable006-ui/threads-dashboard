@@ -7065,7 +7065,7 @@
       "first_date": "2026-12-23"
     },
     "DhStBeRiJkR": {
-      "likes": 8592,
+      "likes": 8593,
       "first_date": "2026-12-25"
     },
     "DhWuRjLo49M": {
@@ -7077,7 +7077,7 @@
       "first_date": "2026-12-27"
     },
     "DhZtDOOowHX": {
-      "likes": 8460,
+      "likes": 8459,
       "first_date": "2026-12-27"
     },
     "DhdIiMRo1gZ": {
@@ -7093,34 +7093,19 @@
       "first_date": "2026-12-28"
     },
     "DhfkZIYH4rQ": {
-      "likes": 8023,
+      "likes": 8025,
       "first_date": "2026-12-29"
     },
     "DhiBTBnIP2k": {
-      "likes": 39000,
+      "likes": 40000,
       "first_date": "2026-12-29"
     },
     "DhjrHU6D5mW": {
-      "likes": 10000,
+      "likes": 14000,
       "first_date": "2026-12-30"
     }
   },
   "script_history": [
-    {
-      "date": "2026-12-16",
-      "ids": [
-        "DggvD4fGFRs",
-        "Dg_lO0cCSRL",
-        "Dg664ddExqD",
-        "Dgy_nIakzXg"
-      ],
-      "categories": [
-        "🤔 好奇型",
-        "⚠️ 警示型",
-        "🔄 顛覆型",
-        "🪞 代入型"
-      ]
-    },
     {
       "date": "2026-12-16",
       "ids": [
@@ -7548,6 +7533,21 @@
         "DhE6g35GZVd",
         "DhiBTBnIP2k",
         "DhCkUbfku3Q"
+      ],
+      "categories": [
+        "🤔 好奇型",
+        "⚠️ 警示型",
+        "🔄 顛覆型",
+        "🪞 代入型"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "ids": [
+        "DhE6g35GZVd",
+        "DhiBTBnIP2k",
+        "DhCkUbfku3Q",
+        "DhEz-GhDv-p"
       ],
       "categories": [
         "🤔 好奇型",
