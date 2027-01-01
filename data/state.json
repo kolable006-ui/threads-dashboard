@@ -7101,34 +7101,27 @@
       "first_date": "2026-12-29"
     },
     "DhjrHU6D5mW": {
-      "likes": 10000,
+      "likes": 19000,
       "first_date": "2026-12-30"
     },
     "Dhk4hk3knA6": {
-      "likes": 6834,
+      "likes": 9698,
       "first_date": "2026-12-31"
     },
     "DhlJXHuGGvb": {
       "likes": 6604,
       "first_date": "2026-12-31"
+    },
+    "DhnHXi9o4em": {
+      "likes": 15000,
+      "first_date": "2027-01-01"
+    },
+    "Dha85CsE094": {
+      "likes": 13000,
+      "first_date": "2027-01-01"
     }
   },
   "script_history": [
-    {
-      "date": "2026-12-17",
-      "ids": [
-        "DhCB4s6GUwB",
-        "DhCkUbfku3Q",
-        "Dghij6bmHxy",
-        "DhBfvRgk9uO"
-      ],
-      "categories": [
-        "🤔 好奇型",
-        "⚠️ 警示型",
-        "🔄 顛覆型",
-        "🪞 代入型"
-      ]
-    },
     {
       "date": "2026-12-17",
       "ids": [
@@ -7562,6 +7555,21 @@
         "⚠️ 警示型",
         "🔄 顛覆型",
         "🪞 代入型"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "ids": [
+        "DhnHXi9o4em",
+        "Dha85CsE094",
+        "DhFIv8eI9mR",
+        "DhE6g35GZVd"
+      ],
+      "categories": [
+        "🔥 萬用開頭",
+        "🤔 好奇型",
+        "⚠️ 警示型",
+        "🔄 顛覆型"
       ]
     }
   ]
